@@ -5,4 +5,4 @@ Welcome to my simple cocktail app, where you can discover the world of mixology 
 * [Home](https://github.com/yourusername/yourrepository/wiki/Gallery)
 * [Gallery](https://github.com/sophieboyle1/mobile-app-project/wiki/Gallery)
 * [Contact](https://github.com/sophieboyle1/mobile-app-project/wiki/Contact)
-* [Location](https://github.com/yourusername/yourrepository/wiki/Gallery)
+* [Location](https://github.com/sophieboyle1/mobile-app-project/wiki/Location)
