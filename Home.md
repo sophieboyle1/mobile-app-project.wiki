@@ -2,9 +2,9 @@ Welcome to my cocktail website, where you can discover the world of mixology and
 
 ![main](https://github.com/sophieboyle1/mobile-app-project/assets/74831428/6a054d14-4bb8-4308-baf7-ea4867843cc2)
 
-[Home](https://github.com/yourusername/yourrepository/wiki/Gallery)
-[Gallery](https://github.com/yourusername/yourrepository/wiki/Gallery)
-[Contact](https://github.com/yourusername/yourrepository/wiki/Gallery)
-[Location](https://github.com/yourusername/yourrepository/wiki/Gallery)
+*[Home](https://github.com/yourusername/yourrepository/wiki/Gallery)
+*[Gallery](https://github.com/sophieboyle1/mobile-app-project/wiki/Gallery)
+*[Contact](https://github.com/yourusername/yourrepository/wiki/Gallery)
+*[Location](https://github.com/yourusername/yourrepository/wiki/Gallery)
 
 
