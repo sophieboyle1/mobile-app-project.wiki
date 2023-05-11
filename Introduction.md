@@ -1,0 +1,2 @@
+Welcome to my cocktail website, where you can discover the world of mixology and learn how to make delicious cocktails at home. In addition to the collection of cocktail recipes, we also have a gallery page where you can browse photos of our favorite cocktails. And if you have a cocktail recipe you'd like to share, we have a contact form where you can request to add your own cocktails to the site.
+![main](https://github.com/sophieboyle1/mobile-app-project/assets/74831428/e0f75ef2-e13f-4581-b7f7-1c56e63e93b3)
