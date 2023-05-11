@@ -2,7 +2,7 @@ Welcome to my simple cocktail app, where you can discover the world of mixology 
 
 ![main](https://github.com/sophieboyle1/mobile-app-project/assets/74831428/6a054d14-4bb8-4308-baf7-ea4867843cc2)
 
-* [Home](https://github.com/yourusername/yourrepository/wiki/Gallery)
+* [Home](https://github.com/sophieboyle1/mobile-app-project/wiki/homepge)
 * [Gallery](https://github.com/sophieboyle1/mobile-app-project/wiki/Gallery)
 * [Contact](https://github.com/sophieboyle1/mobile-app-project/wiki/Contact)
 * [Location](https://github.com/sophieboyle1/mobile-app-project/wiki/Location)
